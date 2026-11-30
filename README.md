@@ -1,4 +1,4 @@
-# CLEVER IMMO property presentation
+# Clever-Immo-Invest GmbH property presentation
 
 Interactive German property presentation for Hirsauer Straße 150 and 152 in Pforzheim-Dillweißenstein.
 

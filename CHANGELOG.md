@@ -1,3 +1,8 @@
+# Company name update - 30 November 2026
+
+- Updated the visible header and closing company identity, page title, description, accessible logo labels and enquiry/document drawers to Clever-Immo-Invest GmbH.
+- Kept the original archived presentation as the historical baseline.
+
 # Customer revisions — 30 November 2026
 
 - Annual base rents: No. 150 €45,591; No. 152 €20,580; total €66,171.
