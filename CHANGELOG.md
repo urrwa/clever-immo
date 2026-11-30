@@ -1,3 +1,8 @@
+# Unified logo - 30 November 2026
+
+- Replaced the old logo plus separate company-name text with a single transparent navy/gold Clever-Immo-Invest GmbH logo in the header and closing section.
+- Added a matching favicon and responsive logo sizing. Removed the separate underlined company-name label.
+
 # Company name update - 30 November 2026
 
 - Updated the visible header and closing company identity, page title, description, accessible logo labels and enquiry/document drawers to Clever-Immo-Invest GmbH.

@@ -19,3 +19,5 @@ Run `npm run check` to validate JavaScript syntax.
 ## Deployment
 
 Static website: no build command or framework required. Serve the repository root, or import this repository into Vercel with Framework Preset **Other**.
+
+The current logo is `clever-immo-invest-logo.png`: a unified navy/gold property emblem and company wordmark on a transparent background. `clever-immo-invest-icon.svg` supplies the matching favicon. The header and closing section use the same logo asset.
