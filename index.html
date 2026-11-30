@@ -1,0 +1,348 @@
+<!DOCTYPE html>
+<html lang="de"><head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>CLEVER IMMO – Hirsauer Straße 150 und 152</title>
+<meta name="description" content="Interaktive Investmentpräsentation: Hirsauer Straße 150 und 152, Pforzheim-Dillweißenstein.">
+<link rel="icon" href="clever-immo.webp">
+<html><head><link rel="stylesheet" href="styles.css"></head></html></head>
+<body>
+<a class="skip" href="#deck" style="position:absolute;left:-999px">Zum Inhalt</a>
+
+<div id="hud">
+  <a class="brand" href="#s1" aria-label="CLEVER IMMO – zum Anfang"><img src="clever-immo.webp" alt="CLEVER IMMO" width="1254" height="514"></a>
+  <div id="prog" aria-hidden="true"><i style="width: 0%;"></i></div>
+  <nav class="dock" aria-label="Präsentationsnavigation">
+    <button id="prev" aria-label="Vorherige Folie">←</button>
+    <span id="cnt" aria-live="polite" aria-atomic="true">01 / 14</span>
+    <button id="next" aria-label="Nächste Folie">→</button>
+    <i class="sep"></i>
+    <button id="ovBtn" aria-haspopup="dialog">Übersicht</button>
+    <button id="srcBtn" aria-haspopup="dialog">Quellen</button>
+    <button id="rstBtn" title="Alle interaktiven Berechnungen zurücksetzen" aria-label="Alle Berechnungen zurücksetzen"><span class="hm">Zurücksetzen</span><span class="sm">↺</span></button>
+    <button id="fsBtn" class="hm">Vollbild</button>
+  </nav>
+</div>
+
+<main id="deck">
+
+<!-- 1 -->
+<section class="slide mid" id="s1" data-title="Opening" aria-label="Folie 1: Opening">
+  <svg class="art" viewbox="0 0 800 800" fill="none" stroke="currentColor" stroke-width="1.4" aria-hidden="true" preserveaspectratio="xMidYMid slice">
+    <g vector-effect="non-scaling-stroke">
+      <path class="draw" pathlength="1" style="--d:.1" d="M90 700H710"></path>
+      <path class="draw" pathlength="1" style="--d:.2" d="M140 700V360L300 250L460 360V700"></path>
+      <path class="draw" pathlength="1" style="--d:.5" d="M460 700V300L620 190L780 300V700"></path>
+      <path class="draw" pathlength="1" style="--d:.8" d="M370 280V220H400V262"></path>
+      <path class="draw" pathlength="1" style="--d:.9;stroke:#D2B66A" d="M300 250V700"></path>
+      <path class="draw" pathlength="1" style="--d:1" d="M180 420H260M180 500H260M180 580H260M340 420H420M340 500H420M340 580H420"></path>
+      <path class="draw" pathlength="1" style="--d:1.2" d="M500 380H580M500 460H580M500 540H580M660 380H740M660 460H740M660 540H740"></path>
+      <path class="draw" pathlength="1" style="--d:1.4;stroke-dasharray:4 8" d="M40 760H780M40 130H780M90 40V780"></path>
+    </g>
+  </svg>
+  <div class="decor r" style="--i:6">Abstrakte Architekturkomposition – keine Abbildung der Objekte.</div>
+  <div class="wrap">
+    <h1 class="hero"><span class="mask" style="display:block"><span style="--i:1">Zwei Immobilien.</span></span><span class="mask" style="display:block"><span style="--i:2">Ein Standort.</span></span><span class="mask" style="display:block"><span class="g" style="--i:3">Mehrere Perspektiven.</span></span></h1>
+    <div class="loc r" style="--i:5"><div>Hirsauer Straße 150 und 152<small>Pforzheim-Dillweißenstein</small></div>
+      <button class="btn mag" data-go="s2">Kennzahlen ansehen →</button></div>
+  </div>
+  <div class="scrollhint note r" style="--i:7">Scrollen oder Pfeiltasten ← → verwenden</div>
+</section>
+
+<!-- 2 -->
+<section class="slide" id="s2" data-title="Investitionsüberblick" aria-label="Folie 2: Investitionsüberblick">
+  <div class="wrap">
+    <p class="eyebrow r">02 · Überblick</p>
+    <div class="grid g2" style="margin-top:calc(var(--u)*10)">
+      <div>
+        <h2 class="mask"><span style="--i:1">Bestandsertrag mit Entwicklungsoptionen</span></h2>
+        <div class="r" style="--i:3;margin-top:calc(var(--u)*80)">
+          <div class="lab">Gesamtangebot</div>
+          <div class="big"><span data-count="1990000" data-fmt="eur0">1.990.000 €</span></div>
+          <div class="lab" style="margin-top:12px;max-width:640px">Bestand und genehmigter Neubau gemeinsam. Der Bestand allein wird mit 1.040.000 € angesetzt.</div>
+        </div>
+      </div>
+      <div class="stack">
+        <div class="r" style="--i:2"><span class="v"><span data-count="2" data-fmt="int">2</span></span><span class="lab">benachbarte Immobilien</span></div>
+        <div class="r" style="--i:3"><span class="v"><span data-count="8" data-fmt="int">8</span> + <span data-count="1" data-fmt="int">1</span></span><span class="lab">Wohnungen und Gewerbeeinheit</span></div>
+        <div class="r" style="--i:4"><span class="v"><span data-count="1040000" data-fmt="eur0">1.040.000 €</span></span><span class="lab">Bestandskaufpreis</span></div>
+        <div class="r" style="--i:5"><span class="v"><span data-count="66171" data-fmt="eur0">66.171 €</span></span><span class="lab">Jahreskaltmiete</span></div>
+      </div>
+    </div>
+    <div class="foot r" style="--i:6"><p class="note">Aktualisierte Jahreskaltmiete laut Kundenangabe: 45.591 € für Nr. 150 und 20.580 € für Nr. 152. Gesamt: 66.171 €.</p></div>
+  </div>
+</section>
+
+<!-- 3 -->
+<section class="slide gray" id="s3" data-title="Kaufpreisstruktur" aria-label="Folie 3: Kaufpreisstruktur">
+  <div class="wrap">
+    <p class="eyebrow r">03 · Kaufpreisstruktur</p>
+    <h2 class="mask"><span style="--i:1">Bestand und Entwicklung getrennt betrachten</span></h2>
+    <div class="bar r" style="--i:3" role="group" aria-label="Kaufpreisbestandteile, proportional dargestellt">
+      <button class="seg s150" aria-label="Hirsauer Straße 150, 700.000 €" style="--w:35.18%" aria-pressed="true" data-seg="150"><span class="n">Hirsauer Straße 150</span><span class="p">700.000 €</span></button>
+      <button class="seg s152" aria-label="Hirsauer Straße 152, 340.000 €" style="--w:17.09%" aria-pressed="false" data-seg="152"><span class="n">Nr. 152</span><span class="p">340.000 €</span></button>
+      <button class="seg neu" aria-label="Genehmigter Neubau, 950.000 €" style="--w:47.74%" aria-pressed="false" data-seg="neu"><span class="n">Genehmigter Neubau</span><span class="p">950.000 €</span></button>
+    </div>
+    <ul class="lg3 r" style="--i:4"><li><span><i style="--c:#06285F"></i>Hirsauer Straße 150</span><b>700.000 €</b></li><li><span><i style="--c:#2d4f8a"></i>Hirsauer Straße 152</span><b>340.000 €</b></li><li><span><i style="--c:#E8DCC0;outline:1px dashed #B89B50"></i>Genehmigter Neubau</span><b>950.000 €</b></li></ul>
+    <div class="axis r" style="--i:4"><span>Bestand: 1.040.000 € (52,26 %)</span><span>Gesamtangebot: 1.990.000 €</span></div>
+    <div class="detail r" style="--i:5" id="segDetail" aria-live="polite"><h3>Hirsauer Straße 150 · 700.000 €</h3><p class="lab" style="font-size:var(--t-body)">Wohn- und Geschäftshaus, Baujahr 1953, 5 Wohnungen und 1 Gewerbeeinheit. Teil des Bestandskaufpreises von 1.040.000 €.</p></div>
+    <div class="total r" style="--i:6"><div><span class="lab">Gesamtangebot</span> <span class="num" style="font-size:calc(var(--u)*64)" data-count="1990000" data-fmt="eur0">1.990.000 €</span></div>
+      <div class="qual"><span><b>Genehmigter Neubau:</b> 950.000 € im Gesamtangebot. Bauausführung und Projektkosten werden separat kalkuliert.</span></div></div>
+  </div>
+</section>
+
+<!-- 4 -->
+<section class="slide" id="s4" data-title="Hirsauer Straße 150" aria-label="Folie 4: Hirsauer Straße 150">
+  <div class="wrap">
+    <p class="eyebrow r">04 · Hirsauer Straße 150</p>
+    <div class="grid g4">
+      <div>
+        <h2 class="mask"><span style="--i:1">Der größere Ertragsbaustein</span></h2>
+        <div class="r" style="--i:3;margin-top:calc(var(--u)*50)"><div class="lab">Kaufpreis</div><div class="big"><span data-count="700000" data-fmt="eur0">700.000 €</span></div></div>
+        <div class="artbox r" style="--i:4;margin-top:calc(var(--u)*40);max-width:calc(var(--u)*640)" data-art="roof" role="img" aria-label="Schematische Linienzeichnung eines Wohn- und Geschäftshauses mit gestrichelter Dachausbau-Option"><svg viewbox="0 0 440 280"><path class="ln " d="M10 250H430"></path><path class="ln " d="M110 250V100H310V250Z"></path><path class="ln " d="M104 100L210 40L316 100"></path><path class="ln " d="M132.22222222222223 114h22.22222222222222v29.333333333333336h-22.22222222222222Z"></path><path class="ln " d="M132.22222222222223 157.33333333333334h22.22222222222222v29.333333333333336h-22.22222222222222Z"></path><path class="ln " d="M132.22222222222223 200.66666666666669h22.22222222222222v29.333333333333336h-22.22222222222222Z"></path><path class="ln " d="M176.66666666666666 114h22.22222222222222v29.333333333333336h-22.22222222222222Z"></path><path class="ln " d="M176.66666666666666 157.33333333333334h22.22222222222222v29.333333333333336h-22.22222222222222Z"></path><path class="ln " d="M176.66666666666666 200.66666666666669h22.22222222222222v29.333333333333336h-22.22222222222222Z"></path><path class="ln " d="M221.11111111111111 114h22.22222222222222v29.333333333333336h-22.22222222222222Z"></path><path class="ln " d="M221.11111111111111 157.33333333333334h22.22222222222222v29.333333333333336h-22.22222222222222Z"></path><path class="ln " d="M221.11111111111111 200.66666666666669h22.22222222222222v29.333333333333336h-22.22222222222222Z"></path><path class="ln " d="M265.55555555555554 114h22.22222222222222v29.333333333333336h-22.22222222222222Z"></path><path class="ln " d="M265.55555555555554 157.33333333333334h22.22222222222222v29.333333333333336h-22.22222222222222Z"></path><path class="ln " d="M265.55555555555554 200.66666666666669h22.22222222222222v29.333333333333336h-22.22222222222222Z"></path><path class="ln dash fill" d="M140 100L220 52L300 100V70L270 52"></path><path class="ln dash" d="M150 96V70H200"></path><text x="326" y="76" font-size="14" fill="currentColor" font-family="inherit">52 m² Option</text></svg></div>
+        <p class="note r" style="--i:5">Schematische Darstellung, keine Abbildung des Gebäudes.</p>
+      </div>
+      <div>
+        <dl class="profile r" style="--i:3">
+          <dt>Nutzung</dt><dd>Wohn- und Geschäftshaus</dd>
+          <dt>Einheiten</dt><dd>5 Wohnungen + 1 Gewerbeeinheit</dd>
+          <dt>Jahreskaltmiete</dt><dd class="gold">45.591 €</dd><dt>Baujahr</dt><dd>1953</dd>
+          <dt>Wohnfläche (angegeben)</dt><dd>338,12 m²</dd>
+          <dt>Nutzfläche (angegeben)</dt><dd>145,48 m²</dd>
+          <dt>Dachausbau</dt><dd class="gold">52 m² · Entwicklungsoption</dd>
+        </dl>
+        <div class="qual r" style="--i:4;margin-top:calc(var(--u)*30)"><span><b>Abgleich erforderlich:</b> Die Flächenangaben sind abzugleichen. Die 52 m² Dachausbau sind zusätzliche Nutzfläche, nicht automatisch vermietbare Wohnfläche.</span></div>
+        <div class="r" style="--i:5;margin-top:calc(var(--u)*30)"><button class="btn" data-drawer="rent150">Mietdetails öffnen</button></div>
+      </div>
+    </div>
+  <figure class="property-photo r"><img src="https://images.unsplash.com/photo-1530397828239-f3bf2ee629df?auto=format&amp;fit=crop&amp;w=1400&amp;q=85" alt="Berlin · Architektur-Beispiel" width="1400" height="840" loading="lazy"><figcaption>Beispielaufnahme · zeigt nicht die angebotenen Objekte</figcaption></figure></div>
+</section>
+
+<!-- 5 -->
+<section class="slide gray" id="s5" data-title="Hirsauer Straße 152" aria-label="Folie 5: Hirsauer Straße 152">
+  <div class="wrap">
+    <p class="eyebrow r">05 · Hirsauer Straße 152</p>
+    <h2 class="mask"><span style="--i:1">Drei Wohnungen als zweiter Bestandsbaustein</span></h2>
+    <div class="grid g5" style="margin-top:calc(var(--u)*60)">
+      <div>
+        <div class="r" style="--i:2;display:grid;grid-template-columns:1fr 1fr;gap:calc(var(--u)*34) calc(var(--u)*30)">
+          <div><div class="lab">Kaufpreis</div><div class="num" style="font-size:calc(var(--u)*66)"><span data-count="340000" data-fmt="eur0">340.000 €</span></div></div>
+          <div><div class="lab">Jahreskaltmiete</div><div class="num" style="font-size:calc(var(--u)*66)"><span data-count="20580" data-fmt="eur0">20.580 €</span></div></div>
+          <div><div class="lab">Wohnfläche lt. Mietaufstellung</div><div class="num" style="font-size:calc(var(--u)*46)">168 m²</div></div>
+          <div><div class="lab">Grundstück</div><div class="num" style="font-size:calc(var(--u)*46)">483 m²</div></div>
+          <div><div class="lab">Baujahr</div><div class="num" style="font-size:calc(var(--u)*46)">1982</div></div>
+          <div><div class="lab">Heizung</div><div class="num" style="font-size:calc(var(--u)*30);line-height:1.2">Erdgas · Wärmeerzeuger Baujahr 2004</div></div>
+        </div>
+      </div>
+      <div>
+        <div class="roofshape r" style="--i:2" aria-hidden="true"></div>
+        <div class="floors" id="floors" role="group" aria-label="Schematisches Gebäudeschnitt-Diagramm, Geschosse wählbar">
+          <button class="floor r" style="--i:3" aria-pressed="false" data-fl="DG"><b>DG</b><span>Dachgeschoss</span><span class="arrow">→</span></button>
+          <button class="floor r" style="--i:4" aria-pressed="false" data-fl="OG"><b>OG</b><span>Obergeschoss</span><span class="arrow">→</span></button>
+          <button class="floor r" style="--i:5" aria-pressed="true" data-fl="EG"><b>EG</b><span>Erdgeschoss</span><span class="arrow">→</span></button>
+        </div>
+        <div class="detail r" style="--i:6;margin-top:18px;min-height:0" id="flDetail" aria-live="polite"><h3>Erdgeschoss · eine von drei Wohnungen</h3><p class="lab" style="margin-top:6px">Einzelmiete je Geschoss: laut Mietaufstellung des Exposés, in diesem Datenstand nicht gesondert ausgewiesen.</p><div class="mt" style="margin-top:10px"><span>Gesamt, alle drei Wohnungen</span><b>20.580 € p. a.</b></div><div class="mt"><span>Monatlich</span><b>1.715 €</b></div><div class="mt"><span>Ø auf 168 m²</span><b>10,21 €/m² mtl.</b></div></div>
+        <p class="note" style="margin-top:8px">Schematisches Diagramm, nicht maßstäblich.</p>
+      </div>
+    </div>
+    <div class="foot r" style="--i:7"><p class="note">Angaben laut Exposé und Mietaufstellung. Zustand der Heizungsanlage und Investitionsbedarf sind nicht bestätigt.</p></div>
+  <figure class="property-photo r"><img src="https://images.unsplash.com/photo-1559130347-51b7bb97bae8?auto=format&amp;fit=crop&amp;w=1400&amp;q=85" alt="Berlin · Architektur-Beispiel" width="1400" height="840" loading="lazy"><figcaption>Beispielaufnahme · zeigt nicht die angebotenen Objekte</figcaption></figure></div>
+</section>
+
+<!-- 6 -->
+<section class="slide" id="s6" data-title="Mieterträge" aria-label="Folie 6: Mieterträge"><div class="wrap">
+  <p class="eyebrow r">06 · Mieterträge</p>
+  <h2 class="mask"><span>66.171 € Jahreskaltmiete. Klar aufgeteilt.</span></h2>
+  <p class="lead r">Zwei benachbarte Immobilien, eine gemeinsame Ertragsbasis.</p>
+  <div class="rent-summary r">
+    <div><span class="lab">Hirsauer Straße 150</span><strong class="num">45.591 €</strong><span class="lab">pro Jahr · 5 Wohnungen + 1 Gewerbeeinheit</span></div>
+    <div><span class="lab">Hirsauer Straße 152</span><strong class="num">20.580 €</strong><span class="lab">pro Jahr · 3 Wohnungen</span></div>
+    <div class="rent-total"><span class="lab">Gesamte Jahreskaltmiete</span><strong class="num">66.171 €</strong><span class="lab">5.514,25 € pro Monat</span></div>
+  </div>
+  <div class="rent-share r" role="img" aria-label="Anteil an der Jahreskaltmiete: Nr. 150 rund 68,9 Prozent, Nr. 152 rund 31,1 Prozent"><span style="width:68.9%">Nr. 150 · 68,9 %</span><span style="width:31.1%">Nr. 152 · 31,1 %</span></div>
+  <div class="foot r"><p class="note">Jahreskaltmieten laut aktualisierter Kundenangabe vom 30.11.2026. Monatlicher Gesamtbetrag = 66.171 € ÷ 12.</p></div>
+  <p class="note area-note">Flächenabgleich Nr. 150: Die bereits angegebene Differenz von 23,24 m² ist anhand der Flächenunterlagen abzustimmen.</p>
+</div></section>
+
+<!-- 7 -->
+<section class="slide navy" id="s7" data-title="Makrolage" aria-label="Folie 7: Makrolage">
+  <div class="wrap">
+    <p class="eyebrow r">07 · Makrolage</p>
+    <h2 class="mask"><span style="--i:1">Zwischen Karlsruhe und Stuttgart</span></h2>
+    <div class="r" style="--i:3;margin-top:calc(var(--u)*30)">
+      <svg class="map" viewbox="0 0 1000 300" role="img" aria-label="Schematisches Diagramm: Karlsruhe, Pforzheim, Stuttgart, verbunden über A8 und Schiene">
+        <g fill="none" stroke="#E8DCC0" stroke-width="2">
+          <path class="draw" pathlength="1" style="--d:.3" d="M110 200 C 300 190, 380 120, 500 120 S 720 190, 890 200"></path>
+          <path class="draw" pathlength="1" style="--d:.6;stroke-dasharray:.02 .015;stroke:#D2B66A;stroke-width:1.5" d="M110 214 C 300 206, 380 136, 500 136 S 720 206, 890 214"></path>
+        </g>
+        <g font-family="inherit" fill="#fff" text-anchor="middle">
+          <circle cx="110" cy="200" r="12" fill="#06285F" stroke="#E8DCC0" stroke-width="2"></circle>
+          <circle cx="890" cy="200" r="12" fill="#06285F" stroke="#E8DCC0" stroke-width="2"></circle>
+          <circle cx="500" cy="120" r="22" fill="#D2B66A" stroke="#fff" stroke-width="3"></circle><circle cx="500" cy="120" r="36" fill="none" stroke="#D2B66A" stroke-width="1.2" opacity=".6"></circle>
+          <text x="110" y="248" font-size="26" font-weight="700">Karlsruhe</text>
+          <text x="890" y="248" font-size="26" font-weight="700">Stuttgart</text>
+          <text x="500" y="52" font-size="32" font-weight="800">Pforzheim</text>
+          <text x="500" y="176" font-size="16" fill="#E8DCC0" opacity=".9">Hirsauer Straße 150 / 152 · Dillweißenstein</text>
+          <text x="262" y="132" font-size="16" fill="#D2B66A" font-weight="600" transform="rotate(-12 262 132)">A8 und Schiene</text>
+          <text x="738" y="132" font-size="16" fill="#D2B66A" font-weight="600" transform="rotate(12 738 132)">A8 und Schiene</text>
+        </g>
+      </svg>
+      <p class="note" style="text-align:right">Schematische Darstellung – keine maßstäbliche Karte, keine Entfernungen oder Fahrzeiten.</p>
+    </div>
+    <ul class="chips r" style="--i:4">
+      <li>Präzisionstechnik<small>Industrielle Tradition</small></li>
+      <li>Edelmetallverarbeitung<small>Schmuck- und Uhrenstandort</small></li>
+      <li>IT, Design, Medizintechnik<small>Vielfältige Branchenbasis</small></li>
+      <li>Hochschule Pforzheim<small>Studierende und Fachkräfte</small></li>
+    </ul>
+    <div class="foot r" style="--i:5"><p class="note">Standortbeschreibung auf Grundlage des Exposés und öffentlicher Quellen; keine eigene Wirtschaftsanalyse.</p><button class="srcbtn" data-src="standort">Quelle</button></div>
+  </div>
+</section>
+
+<!-- 8 -->
+<!-- 9 -->
+<section class="slide gray" id="s9" data-title="Mikrolage" aria-label="Folie 8: Mikrolage">
+  <div class="wrap">
+    <p class="eyebrow r">08 · Mikrolage</p>
+    <h2 class="mask"><span style="--i:1">Nagoldtal und Stadtteilinfrastruktur prägen das Umfeld</span></h2>
+    <div class="grid g9" style="margin-top:calc(var(--u)*50)">
+      <div class="r" style="--i:2">
+        <div class="mapwrap real-map" id="microMap"><iframe class="location-map" title="Karte: Hirsauer Straße 150 und 152, Pforzheim-Dillweißenstein" src="https://maps.google.com/maps?q=Hirsauer%20Stra%C3%9Fe%20150%2C%2075180%20Pforzheim&amp;z=16&amp;output=embed" loading="lazy" referrerpolicy="no-referrer-when-downgrade" allowfullscreen></iframe></div>
+        <div class="poi-list" aria-label="Orte im Umfeld"><button class="hs obj" data-spot="obj" aria-pressed="false"><span class="tt">Hirsauer Straße 150 / 152</span>★</button>
+          <button class="hs" data-spot="lud" aria-pressed="false"><span class="tt">Ludwigsplatz</span>1</button>
+          <button class="hs" data-spot="nag" aria-pressed="false"><span class="tt">Nagold und Freiräume</span>2</button>
+          <button class="hs" data-spot="sch" aria-pressed="false"><span class="tt">Dillweißensteinschule</span>3</button>
+          <button class="hs" data-spot="bus" aria-pressed="false"><span class="tt">Örtlicher Nahverkehr</span>4</button>
+          <button class="hs" data-spot="bhf" aria-pressed="false"><span class="tt">Bahnhof Pforzheim-Weißenstein</span>5</button>
+          <button class="hs" data-spot="svc" aria-pressed="false"><span class="tt">Lokale Versorgung</span>6</button>
+        </div><p class="note" style="margin-top:8px"><a href="https://www.google.com/maps/search/?api=1&amp;query=Hirsauer+Stra%C3%9Fe+150+Pforzheim" target="_blank" rel="noopener noreferrer">Standort in Google Maps öffnen</a></p>
+      </div>
+      <div>
+        <div class="detail r" style="--i:3;margin-top:0" id="spotDetail" aria-live="polite"><h3>Orte erkunden</h3><p class="lab" style="margin-top:8px">Wählen Sie einen Punkt auf der Skizze (1–6) für Hinweise zum Umfeld.</p></div>
+        <div class="cons r" style="--i:4"><div class="qual"><span>Kein Hochwassergebiet laut Eigentümerangabe.</span></div></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- 10 -->
+<section class="slide" id="s10" data-title="Stadtentwicklung" aria-label="Folie 9: Stadtentwicklung">
+  <div class="wrap">
+    <p class="eyebrow r">09 · Stadtteilentwicklung</p>
+    <h2 class="mask"><span style="--i:1">Öffentlicher Raum mit langfristiger Aufwertungsperspektive</span></h2>
+    <p class="lead r" style="--i:2">Die Stadt plant die Neugestaltung von Hirsauer Straße und Nagoldufer. Die Schritte zeigen den Planungsrahmen, nicht feste Bauzeiten.</p>
+    <div class="tl r" style="--i:3" id="timeline">
+      <button aria-expanded="true"><span class="st">Schritt 1</span><h3>Öffentlichkeitsbeteiligung</h3><p>Beteiligung der Bürgerinnen und Bürger zur künftigen Gestaltung von Straßenraum und Uferbereich.</p></button>
+      <button aria-expanded="false"><span class="st">2026 / 2027</span><h3>Wettbewerbsverfahren</h3><p>Gestalterischer Wettbewerb für Hirsauer Straße und Nagoldufer. Ergebnisse und Termine sind offen.</p></button>
+      <button class="fut" aria-expanded="false"><span class="st">Folgeschritt</span><h3>Weitere Planung</h3><p>Vertiefung der Wettbewerbsergebnisse. Kosten und Finanzierung sind in diesem Stand nicht benannt.</p></button>
+      <button class="fut" aria-expanded="false"><span class="st">Möglich</span><h3>Etappenweise Umsetzung</h3><p>Eine mögliche Umsetzung in Bauabschnitten. Zeitpunkte, Budget und Fertigstellung sind nicht festgelegt.</p></button>
+    </div>
+    <div class="qual r" style="--i:4;margin-top:calc(var(--u)*50)"><span><b>Langfristiges Wertsteigerungspotenzial</b></span></div>
+    <div class="foot r" style="--i:5"><p class="note">Kommunale Planung; keine Bau-, Budget- oder Fertigstellungstermine angegeben.</p><button class="srcbtn" data-src="stadt">Quelle</button></div>
+  </div>
+</section>
+
+<!-- 11 -->
+<section class="slide gray" id="s11" data-title="Kaufpreise Dillweißenstein" aria-label="Folie 10: Kaufpreise Dillweißenstein"><div class="wrap">
+  <p class="eyebrow r">10 · Kaufpreise im Stadtteil</p>
+  <h2 class="mask"><span>Der Wohnungsmarkt in Dillweißenstein</span></h2>
+  <p class="lead r">Laut eigener Recherche liegen die durchschnittlichen Kaufpreise für Wohnungen in Pforzheim-Dillweißenstein bei rund:</p>
+  <div class="market-range r"><div><strong class="num">2.913 €</strong><span>pro m²</span></div><span class="range-connector">bis</span><div><strong class="num">3.186 €</strong><span>pro m²</span></div></div>
+  <div class="range-rule r" aria-hidden="true"></div>
+  <div class="foot r"><p class="note">Eigene Recherche laut Kundenangabe vom 30.11.2026. Orientierungswerte für Wohnungen im Stadtteil; keine Bewertung der einzelnen Objekte.</p><button class="srcbtn" data-src="markt">Datengrundlage</button></div>
+</div></section>
+
+<!-- 12 -->
+<section class="slide" id="s12" data-title="Mietmarkt" aria-label="Folie 11: Mietmarkt">
+  <div class="wrap">
+    <p class="eyebrow r">11 · Mietmarkt</p>
+    <div class="grid g2" style="align-items:start">
+      <div>
+        <h2 class="mask"><span style="--i:1">Mietpotenzial wird je Wohnung geprüft</span></h2>
+        <div class="r" style="--i:2;margin-top:calc(var(--u)*60)"><div class="big"><span data-count="8.58" data-fmt="num2">8,58</span> <span style="font-size:.4em">€/m²</span></div>
+          <p class="lab" style="margin-top:12px;max-width:640px">Durchschnittliche ortsübliche Vergleichsmiete laut korrigiertem Mietspiegel 2025 (Datenstand Oktober 2024). Kein aktueller Angebotspreis.</p>
+          <p class="num" style="font-size:calc(var(--u)*44);margin-top:20px"><span class="gold" style="color:#8a6f2c">+9,02 %</span> <span class="lab" style="font-weight:400;font-family:var(--body)">berichteter Anstieg in zwei Jahren</span></p></div>
+      </div>
+      <div class="r" style="--i:3">
+        <h3>Portfolio-Wohnmieten im Vergleich</h3>
+        <div class="scale" role="img" aria-label="Skala von 6 bis 16 Euro pro Quadratmeter: Portfolio 7,16 bis 15,48, Mietspiegel-Durchschnitt 8,58">
+          <div class="base"></div>
+          <div class="rng" style="--a:11.6%;--w:83.2%"></div>
+          <div class="mk" style="--p:25.8%"><span>Ø Mietspiegel 8,58</span></div>
+          <span class="tk" style="left:0%">6 €</span><span class="tk" style="left:11.6%">7,16</span><span class="tk" style="left:94.8%">15,48</span><span class="tk" style="left:100%">16 €</span>
+        </div>
+        <p class="lab">Die Wohnungen des Portfolios liegen bei ca. 7,16–15,48 €/m². Die Spanne zeigt, dass es keinen einheitlichen Zielwert gibt.</p>
+        <p class="lab" style="margin-top:18px"><b>Faktoren der Vergleichsmiete – bitte wählen:</b></p>
+        <div class="fchips" id="factors" role="group" aria-label="Einflussfaktoren auf die Vergleichsmiete">
+          <button aria-pressed="false" data-f="Größe">Größe</button><button aria-pressed="false" data-f="Alter">Alter</button><button aria-pressed="false" data-f="Ausstattung">Ausstattung</button><button aria-pressed="false" data-f="Modernisierung">Modernisierung</button>
+        </div>
+        <div class="detail" style="margin-top:14px;min-height:0;padding:18px 22px" id="facDetail" aria-live="polite"><span class="lab">Wählen Sie einen Faktor, um zu sehen, wie er die Vergleichsmiete beeinflusst.</span></div>
+      </div>
+    </div>
+    <div class="foot r" style="--i:5"><p class="note">Mieterhöhungen sind nicht zugesichert und rechtlich je Wohnung zu prüfen. Der Mietspiegel-Durchschnitt ist kein Zielwert für alle Einheiten.</p><button class="srcbtn" data-src="miete">Quelle</button></div>
+  </div>
+</section>
+
+<!-- 13 -->
+<!-- 14 -->
+<!-- 15 -->
+<!-- 16 -->
+<section class="slide" id="s16" data-title="Entwicklungsoptionen" aria-label="Folie 12: Entwicklungsoptionen">
+  <div class="wrap">
+    <p class="eyebrow r">12 · Entwicklungsoptionen</p>
+    <h2 class="mask"><span style="--i:1">Wertentwicklung braucht eine tragfähige Umsetzung</span></h2>
+    <div class="tabs r" style="--i:2" role="tablist" aria-label="Strategien">
+      <button role="tab" id="t0" aria-selected="true" aria-controls="p0">1 · Bestand halten und optimieren</button>
+      <button role="tab" id="t1" aria-selected="false" aria-controls="p1" tabindex="-1">2 · Dachausbau gesondert kalkulieren</button>
+      <button role="tab" id="t2" aria-selected="false" aria-controls="p2" tabindex="-1">3 · Arealentwicklung prüfen</button>
+    </div>
+    <div class="tp" id="p0" role="tabpanel" aria-labelledby="t0"><div><h3>Erträge sichern, Spielraum nutzen</h3><ul><li>Mieten und Flächen abstimmen (Folie 6)</li><li>Instandhaltungs- und Investitionsbedarf ermitteln</li><li>Mietpotenzial je Wohnung rechtlich prüfen</li><li>Basis: 1.040.000 € Bestandspreis, 66.171 € Jahreskaltmiete</li></ul></div><div data-art="hold" role="img" aria-label="Linienzeichnung zweier Bestandsgebäude"><svg viewbox="0 0 440 280"><path class="ln " d="M10 250H430"></path><path class="ln " d="M50 250V120H200V250Z"></path><path class="ln " d="M44 120L125 60L206 120"></path><path class="ln " d="M71.42857142857143 134h21.428571428571427v22.666666666666664h-21.428571428571427Z"></path><path class="ln " d="M71.42857142857143 170.66666666666666h21.428571428571427v22.666666666666664h-21.428571428571427Z"></path><path class="ln " d="M71.42857142857143 207.33333333333331h21.428571428571427v22.666666666666664h-21.428571428571427Z"></path><path class="ln " d="M114.28571428571428 134h21.428571428571427v22.666666666666664h-21.428571428571427Z"></path><path class="ln " d="M114.28571428571428 170.66666666666666h21.428571428571427v22.666666666666664h-21.428571428571427Z"></path><path class="ln " d="M114.28571428571428 207.33333333333331h21.428571428571427v22.666666666666664h-21.428571428571427Z"></path><path class="ln " d="M157.14285714285714 134h21.428571428571427v22.666666666666664h-21.428571428571427Z"></path><path class="ln " d="M157.14285714285714 170.66666666666666h21.428571428571427v22.666666666666664h-21.428571428571427Z"></path><path class="ln " d="M157.14285714285714 207.33333333333331h21.428571428571427v22.666666666666664h-21.428571428571427Z"></path><path class="ln " d="M230 250V140H380V250Z"></path><path class="ln " d="M224 140L305 90L386 140"></path><path class="ln " d="M251.42857142857142 154h21.428571428571427v31h-21.428571428571427Z"></path><path class="ln " d="M251.42857142857142 199h21.428571428571427v31h-21.428571428571427Z"></path><path class="ln " d="M294.2857142857143 154h21.428571428571427v31h-21.428571428571427Z"></path><path class="ln " d="M294.2857142857143 199h21.428571428571427v31h-21.428571428571427Z"></path><path class="ln " d="M337.1428571428571 154h21.428571428571427v31h-21.428571428571427Z"></path><path class="ln " d="M337.1428571428571 199h21.428571428571427v31h-21.428571428571427Z"></path><path class="ln g" d="M60 262H190M240 262H370"></path></svg></div></div>
+    <div class="tp" id="p1" role="tabpanel" aria-labelledby="t1" hidden=""><div><h3>52 m² Dachausbau in Nr. 150</h3><ul><li>Genehmigungsfähigkeit prüfen</li><li>Baukosten eigenständig kalkulieren</li><li>Finanzierung und nachhaltige Zusatzmiete belegen</li><li>Zusätzliche Nutzfläche ist nicht automatisch vermietbare Wohnfläche</li></ul></div><div data-art="roof" role="img" aria-label="Linienzeichnung mit gestricheltem Dachausbau"><svg viewbox="0 0 440 280"><path class="ln " d="M10 250H430"></path><path class="ln " d="M110 250V100H310V250Z"></path><path class="ln " d="M104 100L210 40L316 100"></path><path class="ln " d="M132.22222222222223 114h22.22222222222222v29.333333333333336h-22.22222222222222Z"></path><path class="ln " d="M132.22222222222223 157.33333333333334h22.22222222222222v29.333333333333336h-22.22222222222222Z"></path><path class="ln " d="M132.22222222222223 200.66666666666669h22.22222222222222v29.333333333333336h-22.22222222222222Z"></path><path class="ln " d="M176.66666666666666 114h22.22222222222222v29.333333333333336h-22.22222222222222Z"></path><path class="ln " d="M176.66666666666666 157.33333333333334h22.22222222222222v29.333333333333336h-22.22222222222222Z"></path><path class="ln " d="M176.66666666666666 200.66666666666669h22.22222222222222v29.333333333333336h-22.22222222222222Z"></path><path class="ln " d="M221.11111111111111 114h22.22222222222222v29.333333333333336h-22.22222222222222Z"></path><path class="ln " d="M221.11111111111111 157.33333333333334h22.22222222222222v29.333333333333336h-22.22222222222222Z"></path><path class="ln " d="M221.11111111111111 200.66666666666669h22.22222222222222v29.333333333333336h-22.22222222222222Z"></path><path class="ln " d="M265.55555555555554 114h22.22222222222222v29.333333333333336h-22.22222222222222Z"></path><path class="ln " d="M265.55555555555554 157.33333333333334h22.22222222222222v29.333333333333336h-22.22222222222222Z"></path><path class="ln " d="M265.55555555555554 200.66666666666669h22.22222222222222v29.333333333333336h-22.22222222222222Z"></path><path class="ln dash fill" d="M140 100L220 52L300 100V70L270 52"></path><path class="ln dash" d="M150 96V70H200"></path><text x="326" y="76" font-size="14" fill="currentColor" font-family="inherit">52 m² Option</text></svg></div></div>
+    <div class="tp" id="p2" role="tabpanel" aria-labelledby="t2" hidden=""><div><h3>Genehmigter Neubau · 950.000 €</h3><ul><li>Genehmigten Neubau als eigenen Projektbaustein betrachten</li><li>Genehmigungsunterlagen und Grundstücksrechte einsehen</li><li>Baukosten und Bauausführung separat kalkulieren</li><li>Zusätzliche Erträge in der Projektkalkulation berücksichtigen</li></ul></div><div data-art="site" role="img" aria-label="Linienzeichnung zweier Gebäude mit gestrichelter Neubaufläche"><svg viewbox="0 0 440 280"><path class="ln " d="M10 250H430"></path><path class="ln " d="M30 250V130H160V250Z"></path><path class="ln " d="M24 130L95 80L166 130"></path><path class="ln " d="M56 144h26v19.333333333333336h-26Z"></path><path class="ln " d="M56 177.33333333333334h26v19.333333333333336h-26Z"></path><path class="ln " d="M56 210.66666666666669h26v19.333333333333336h-26Z"></path><path class="ln " d="M108 144h26v19.333333333333336h-26Z"></path><path class="ln " d="M108 177.33333333333334h26v19.333333333333336h-26Z"></path><path class="ln " d="M108 210.66666666666669h26v19.333333333333336h-26Z"></path><path class="ln " d="M170 250V150H280V250Z"></path><path class="ln " d="M164 150L225 105L286 150"></path><path class="ln " d="M192 164h22v26h-22Z"></path><path class="ln " d="M192 204h22v26h-22Z"></path><path class="ln " d="M236 164h22v26h-22Z"></path><path class="ln " d="M236 204h22v26h-22Z"></path><path class="ln dash fill" d="M310 250V150H420V250"></path><path class="ln dash" d="M300 262H430"></path><text x="318" y="198" font-size="14" fill="currentColor" font-family="inherit">Neubau</text><text x="318" y="216" font-size="12" fill="currentColor" font-family="inherit">Umfang offen</text></svg></div></div>
+    <div class="qual r" style="--i:3;margin-top:calc(var(--u)*34)"><span><b>Keine Doppelzählung:</b> Entfällt Bestandsmiete durch Umbau oder Neubau, darf sie nicht zusätzlich zum Entwicklungsertrag angesetzt werden. Genehmigungen, Baukosten, Finanzierung und nachhaltige Zusatzerträge sind vorab zu belegen.</span></div>
+  </div>
+</section>
+
+<!-- 17 -->
+<section class="slide gray" id="s17" data-title="Prüfbereiche" aria-label="Folie 13: Prüfbereiche">
+  <div class="wrap">
+    <p class="eyebrow r">13 · Prüfung</p>
+    <h2 class="mask"><span style="--i:1">Vier Prüfbereiche bestimmen die Investitionsentscheidung</span></h2>
+    <div class="mx r" style="--i:2" id="matrix">
+      </div>
+    <div class="foot r" style="--i:3"><p class="note">Objektdaten laut Exposé und aktualisierten Kundenangaben. Die Originalunterlagen sind Grundlage der weiteren technischen und rechtlichen Prüfung.</p></div>
+  </div>
+</section>
+
+<!-- 18 -->
+<section class="slide mid" id="s18" data-title="Abschluss" aria-label="Folie 14: Abschluss">
+  <div class="wrap">
+    <p class="eyebrow r">14 · Nächste Schritte</p>
+    <h2 class="mask"><span style="--i:1">Die Grundlage für eine fundierte Kaufentscheidung</span></h2>
+    <ol class="steps r" style="--i:2;list-style:none;padding:0;margin-left:0">
+      <li>Miet- und Flächenangaben abstimmen</li><li>Technischen und rechtlichen Prüfstand bestätigen</li><li>Bestand und Entwicklung separat kalkulieren</li>
+    </ol>
+    <div class="acts r" style="--i:3"><button class="btn solid mag" data-drawer="contact">Besichtigung anfragen</button><button class="btn mag" data-drawer="documents">Unterlagen anfragen</button><button class="btn mag" data-drawer="sources">Quellen prüfen</button></div>
+    <div class="plaque r" style="--i:4"><img src="clever-immo.webp" alt="CLEVER IMMO" width="1254" height="514"></div>
+  </div>
+</section>
+
+<!-- Appendix -->
+<section class="slide" id="s19" data-title="Quellen" aria-label="Anhang: Quellen">
+  <div class="wrap">
+    <p class="eyebrow r">Anhang · Quellen</p>
+    <h2 class="mask"><span style="--i:1">Quellen und Annahmen</span></h2>
+    <div class="srcgrid r" style="--i:2" id="srcApp"></div>
+  </div>
+</section>
+
+</main>
+
+<div class="ov" id="drawerOv" hidden=""><div class="scrim" data-close=""></div>
+  <aside class="drawer" role="dialog" aria-modal="true" aria-labelledby="dTitle"><button class="x" data-close="" aria-label="Schließen">×</button><h3 id="dTitle"></h3><div class="dbody" id="dBody"></div></aside></div>
+<div class="ov" id="overviewOv" hidden=""><div class="ovgrid" role="dialog" aria-modal="true" aria-label="Folienübersicht"><button class="x" data-close="" aria-label="Übersicht schließen">×</button><h3>Folienübersicht</h3><div class="ovlist" id="ovList"></div></div></div>
+
+<script src="app.js" defer></script>
+
+
+</body></html>
